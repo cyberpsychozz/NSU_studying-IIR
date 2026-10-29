@@ -1,0 +1,10 @@
+numpy>=1.26,<2
+pandas>=2.2,<3
+scipy>=1.11,<1.15
+matplotlib>=3.6,<4
+matplotlib-inline>=0.1.7,<0.2
+statsmodels>=0.14.4,<0.15
+ipywidgets>=8.1,<9
+ipykernel>=6.29,<7
+jupyterlab>=4,<5
+seaborn>=0.13,<0.14
