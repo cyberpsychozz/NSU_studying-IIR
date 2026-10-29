@@ -30,3 +30,21 @@ amia-public-challenge-2026/
 yolo_data/
 yolo_data_v2/
 runs/
+*.zip
+
+# Local data and generated visualizations
+*.csv
+*.json
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.webp
+*.bmp
+*.tif
+*.tiff
+*.ico
+*.npz
+/3_course/NLP/lab_2/results/
+/3_course/TSD/HW2/outputs/
