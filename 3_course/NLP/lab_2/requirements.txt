@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+spacy
+datasets
+ipython
+ipykernel
+nbformat
+nbclient
