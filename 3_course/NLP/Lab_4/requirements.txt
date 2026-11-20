@@ -1,0 +1,14 @@
+torch>=2.6,<3
+transformers==4.57.1
+tokenizers>=0.22,<=0.23
+huggingface-hub>=0.34,<1
+datasets==4.4.1
+accelerate>=1.1,<2
+numpy>=2,<2.5
+pandas>=2.2,<3
+scikit-learn>=1.6,<2
+matplotlib>=3.9,<4
+seqeval==1.2.2
+nbclient>=0.10,<1
+nbformat>=5.10,<6
+ipykernel>=6.29,<8
